@@ -1,125 +1,112 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D0A,50:14251B,100:39FF88&height=220&section=header&text=GUBUKDIGITAL&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=MEMBANGUN%20PENGALAMAN%20DIGITAL&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="./assets/gubukdigital-banner.png" alt="GubukDigital — UI Engineer and Frontend Developer" width="100%" />
 
-# GubukDigital
+# GUBUKDIGITAL
 
-### UI ENGINEER | FRONTEND DEVELOPER
+### UI ENGINEER · FRONTEND DEVELOPER
 
-Menciptakan antarmuka digital yang modern, menarik, dan fungsional.
+**Design with purpose. Build with passion.**
 
-<br/>
+Menciptakan antarmuka digital yang modern, responsif, dan bermakna.
 
-[![GitHub](https://img.shields.io/badge/GitHub-GubukDigital-39FF88?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gubukdigital)
+[![GitHub](https://img.shields.io/badge/GitHub-gubukdigital-181717?style=for-the-badge&logo=github)](https://github.com/gubukdigital)
+[![Profile Views](https://komarev.com/ghpvc/?username=gubukdigital&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)](https://github.com/gubukdigital)
 
 </div>
 
 ---
 
-## 🟢 01. Tentang Saya
+## 01 / TENTANG SAYA
 
-Halo! Selamat datang di GubukDigital.
+Halo! Selamat datang di **GubukDigital**.
 
-Saya tertarik pada dunia pengembangan web, desain antarmuka, dan teknologi digital.
+Saya seorang **UI Engineer** yang tertarik pada pengembangan web, desain antarmuka, dan teknologi digital. Fokus saya adalah membangun pengalaman digital yang bukan hanya menarik secara visual, tetapi juga responsif, intuitif, mudah digunakan, dan memiliki struktur kode yang baik.
 
-Fokus saya adalah membangun pengalaman digital yang tidak hanya menarik secara visual, tetapi juga nyaman digunakan, responsif, dan memiliki struktur kode yang baik.
-
-Saya percaya bahwa sebuah antarmuka yang hebat merupakan perpaduan antara desain, kreativitas, dan teknologi.
+> Merancang dengan kreativitas. Membangun dengan teknologi.
 
 ```javascript
 const gubukDigital = {
-  nama: "GubukDigital",
-  peran: "UI Engineer",
-  fokus: [
+  role: "UI Engineer",
+  focus: [
     "User Interface Design",
     "Frontend Development",
     "Responsive Web Design",
     "Modern Web Experience"
   ],
-  teknologi: ["HTML", "CSS", "JavaScript", "React"],
-  prinsip: "Design with purpose. Build with passion."
+  technologies: ["HTML", "CSS", "JavaScript", "React"],
+  philosophy: "Design with purpose. Build with passion."
 };
 ```
 
----
+## 02 / TECH STACK
 
-## 🟢 02. Teknologi & Tools
+**Frontend development**
 
-Teknologi yang saya gunakan dalam pengembangan antarmuka web.
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML, CSS, JavaScript, React" />
+</p>
 
-<div align="center">
+**Tools & workflow**
 
-### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,photoshop,illustrator" alt="VS Code, Git, GitHub, Figma, Photoshop, Illustrator" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
+## 03 / AREA OF INTEREST
 
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
-
-</div>
-
----
-
-## 🟢 03. Fokus Pengembangan
-
-| Bidang | Fokus |
-|:---|:---|
+| Area | Fokus |
+|:--|:--|
 | UI Engineering | Antarmuka modern dan intuitif |
-| Frontend | Pengembangan website |
-| Responsive Design | Tampilan desktop dan mobile |
-| Web Interaction | Interaksi dan pengalaman pengguna |
-| Component Design | Komponen antarmuka yang reusable |
+| Frontend Development | Website responsif dan fungsional |
+| Responsive Design | Pengalaman konsisten di desktop dan mobile |
+| Web Interaction | Interaksi yang jelas dan menyenangkan |
+| Component Design | Komponen UI yang reusable dan terstruktur |
 
----
+## 04 / FEATURED PROJECTS
 
-## 🟢 04. Project Unggulan
+Saat ini profil publik saya menampilkan repository profil **gubukdigital**. Bagian ini siap diisi dengan project pilihan setelah repository portofolio tersedia—saya tidak menambahkan project contoh seolah-olah sudah pernah dibuat.
 
-Berikut adalah tempat untuk menampilkan karya terbaik dari GubukDigital.
+<!-- Setelah punya project, tambahkan kartu/link di sini. Contoh:
+- [Nama Project](https://github.com/gubukdigital/NAMA-REPO) — deskripsi singkat project.
+-->
 
-> Ganti contoh berikut dengan repository project milikmu.
-
-- 🚀 **Project 01** — Website Development
-- 🎨 **Project 02** — UI Design & Implementation
-- 💻 **Project 03** — React Web Application
-
-Setiap project akan menjadi representasi proses belajar, kreativitas, dan pengembangan kemampuan saya.
-
----
-
-## 🟢 05. GitHub Statistics
+## 05 / GITHUB STATISTICS
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=gubukdigital&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39FF88&icon_color=39FF88&text_color=FFFFFF&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gubukdigital&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gubukdigital&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" alt="Top languages" />
 
-<br/>
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gubukdigital&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF88&text_color=FFFFFF" />
-
-<br/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=gubukdigital&theme=dark&hide_border=true&background=0D1117&ring=39FF88&fire=39FF88&currStreakLabel=39FF88" />
+<img width="90%" src="https://streak-stats.demolab.com?user=gubukdigital&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub streak" />
 
 </div>
 
----
-
-## 🟢 06. Mari Terhubung
-
-Saya selalu terbuka untuk belajar, berkolaborasi, dan mengembangkan ide menjadi pengalaman digital yang bermakna.
+## 06 / CONTRIBUTION SNAKE
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-GubukDigital-181717?style=for-the-badge&logo=github)](https://github.com/gubukdigital)
+![GitHub contribution snake](https://raw.githubusercontent.com/gubukdigital/gubukdigital/output/github-contribution-grid-snake-dark.svg)
 
-<br/>
+</div>
 
-**Terima kasih telah berkunjung!**
+## 07 / CURRENT FOCUS
 
-*Merancang dengan kreativitas. Membangun dengan teknologi.*
+- 🌱 Mengembangkan kemampuan frontend development.
+- ⚛️ Memperdalam React dan JavaScript modern.
+- 🎨 Menciptakan antarmuka yang lebih baik dan mudah digunakan.
+- 🚀 Membangun project digital yang bermanfaat.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF88,50:14251B,100:090D0A&height=100&section=footer" width="100%" />
+## 08 / LET'S CONNECT
+
+Terbuka untuk belajar, berbagi ide, dan berkolaborasi dalam project digital.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github)](https://github.com/gubukdigital)
+
+**THANK YOU FOR VISITING!**
+
+<sub>© 2027 GubukDigital · Crafted with creativity and code.</sub>
 
 </div>
