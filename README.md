@@ -17,7 +17,7 @@ Menciptakan antarmuka digital yang modern, responsif, dan bermakna.
 
 ---
 
-## 01 / TENTANG SAYA
+<h2 align="center">👋 TENTANG SAYA</h2>
 
 Halo! Selamat datang di **GubukDigital**.
 
@@ -39,7 +39,7 @@ const gubukDigital = {
 };
 ```
 
-## 02 / TECH STACK
+<h2 align="center">⚡ TECH STACK</h2>
 
 **Frontend development**
 
@@ -53,7 +53,7 @@ const gubukDigital = {
   <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,photoshop,illustrator" alt="VS Code, Git, GitHub, Figma, Photoshop, Illustrator" />
 </p>
 
-## 03 / AREA OF INTEREST
+<h2 align="center">🎯 AREA OF INTEREST</h2>
 
 | Area | Fokus |
 |:--|:--|
@@ -63,7 +63,7 @@ const gubukDigital = {
 | Web Interaction | Interaksi yang jelas dan menyenangkan |
 | Component Design | Komponen UI yang reusable dan terstruktur |
 
-## 04 / FEATURED PROJECTS
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 Saat ini profil publik saya menampilkan repository profil **gubukdigital**. Bagian ini siap diisi dengan project pilihan setelah repository portofolio tersedia—saya tidak menambahkan project contoh seolah-olah sudah pernah dibuat.
 
@@ -93,14 +93,14 @@ Saat ini profil publik saya menampilkan repository profil **gubukdigital**. Bagi
 </div>
 
 
-## 07 / CURRENT FOCUS
+<h2 align="center">🌱 CURRENT FOCUS</h2>
 
 - 🌱 Mengembangkan kemampuan frontend development.
 - ⚛️ Memperdalam React dan JavaScript modern.
 - 🎨 Menciptakan antarmuka yang lebih baik dan mudah digunakan.
 - 🚀 Membangun project digital yang bermanfaat.
 
-## 08 / LET'S CONNECT
+<h2 align="center">🤝 LET'S CONNECT</h2>
 
 Terbuka untuk belajar, berbagi ide, dan berkolaborasi dalam project digital.
 
