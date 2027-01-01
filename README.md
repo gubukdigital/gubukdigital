@@ -82,13 +82,17 @@ Saat ini profil publik saya menampilkan repository profil **gubukdigital**. Bagi
 
 </div>
 
-## 06 / CONTRIBUTION SNAKE
+
+<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
 
 <div align="center">
-
-![GitHub contribution snake](https://raw.githubusercontent.com/gubukdigital/gubukdigital/output/github-contribution-grid-snake-dark.svg)
-
+  <img
+    src="https://raw.githubusercontent.com/gubukdigital/gubukdigital/output/github-contribution-grid-snake.gif"
+    width="100%"
+    alt="GubukDigital Contribution Snake"
+  />
 </div>
+
 
 ## 07 / CURRENT FOCUS
 
