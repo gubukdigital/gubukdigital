@@ -71,14 +71,13 @@ Saat ini profil publik saya menampilkan repository profil **gubukdigital**. Bagi
 - [Nama Project](https://github.com/gubukdigital/NAMA-REPO) — deskripsi singkat project.
 -->
 
-## 05 / GITHUB STATISTICS
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gubukdigital&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gubukdigital&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" alt="Top languages" />
+<img width="49%" src="./profile/stats.svg" alt="GubukDigital GitHub Statistics" />
 
-<img width="90%" src="https://streak-stats.demolab.com?user=gubukdigital&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub streak" />
+<img width="49%" src="./profile/top-langs.svg" alt="GubukDigital Top Languages" />
 
 </div>
 
