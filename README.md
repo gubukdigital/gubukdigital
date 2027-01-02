@@ -7,11 +7,11 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=520&lines=UI+Engineer+%26+Frontend+Developer;Design+with+purpose.+Build+with+passion.;Crafting+responsive+React+interfaces.)](https://github.com/gubukdigital)
 
 <p>
-  <a href="[https://github.com/gubukdigital](https://github.com/gubukdigital)">
-    <img src="[https://img.shields.io/badge/GitHub-gubukdigital-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-gubukdigital-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub" />
+  <a href="https://github.com/gubukdigital">
+    <img src="https://img.shields.io/badge/GitHub-gubukdigital-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <img src="[https://komarev.com/ghpvc/?username=gubukdigital&style=for-the-badge&color=7C3AED&label=VIEWS](https://komarev.com/ghpvc/?username=gubukdigital&style=for-the-badge&color=7C3AED&label=VIEWS)" alt="Profile Views" />
-  <img src="[https://img.shields.io/badge/Status-Open%20to%20Collab-10B981?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Collab-10B981?style=for-the-badge)" alt="Status" />
+  <img src="https://komarev.com/ghpvc/?username=gubukdigital&style=for-the-badge&color=7C3AED&label=VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Collab-10B981?style=for-the-badge" alt="Status" />
 </p>
 
 </div>
@@ -47,7 +47,7 @@
 
 <div align="center">
 
-<img src="[https://skillicons.dev/icons?i=html,css,js,react,vscode,git,github,figma,photoshop,illustrator&perline=10](https://skillicons.dev/icons?i=html,css,js,react,vscode,git,github,figma,photoshop,illustrator&perline=10)" alt="Tech Stack & Tools" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vscode,git,github,figma,photoshop,illustrator&perline=10" alt="Tech Stack & Tools" />
 
 <br />
 <sub><b>Frontend:</b> HTML · CSS · JavaScript · React &nbsp;|&nbsp; <b>Design &amp; Workflow:</b> Figma · Photoshop · Illustrator · Git · VS Code</sub>
@@ -93,7 +93,7 @@
 
 <br />
 
-<img src="[https://raw.githubusercontent.com/gubukdigital/gubukdigital/output/github-contribution-grid-snake.gif](https://raw.githubusercontent.com/gubukdigital/gubukdigital/output/github-contribution-grid-snake.gif)" width="100%" alt="GubukDigital Contribution Snake" />
+<img src="https://raw.githubusercontent.com/gubukdigital/gubukdigital/output/github-contribution-grid-snake.gif" width="100%" alt="GubukDigital Contribution Snake" />
 
 </div>
 
@@ -105,8 +105,8 @@
 
 Terbuka untuk belajar, berbagi ide, *code review*, dan kolaborasi proyek digital.
 
-<a href="[https://github.com/gubukdigital](https://github.com/gubukdigital)">
-  <img src="[https://img.shields.io/badge/Follow-@gubukdigital-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Follow-@gubukdigital-7C3AED?style=for-the-badge&logo=github&logoColor=white)" alt="Follow GitHub" />
+<a href="https://github.com/gubukdigital">
+  <img src="https://img.shields.io/badge/Follow-@gubukdigital-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Follow GitHub" />
 </a>
 
 <br /><br />
