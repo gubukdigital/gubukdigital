@@ -1,115 +1,116 @@
 <div align="center">
 
-<img src="./assets/gubukdigital-banner.png" alt="GubukDigital — UI Engineer and Frontend Developer" width="100%" />
+<img src="./assets/gubukdigital-header.svg" alt="GubukDigital — UI Engineer and Frontend Developer" width="100%" />
 
-# GUBUKDIGITAL
+<br />
 
-### UI ENGINEER · FRONTEND DEVELOPER
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=520&lines=UI+Engineer+%26+Frontend+Developer;Design+with+purpose.+Build+with+passion.;Crafting+responsive+React+interfaces.)](https://github.com/gubukdigital)
 
-**Design with purpose. Build with passion.**
-
-Menciptakan antarmuka digital yang modern, responsif, dan bermakna.
-
-[![GitHub](https://img.shields.io/badge/GitHub-gubukdigital-181717?style=for-the-badge&logo=github)](https://github.com/gubukdigital)
-[![Profile Views](https://komarev.com/ghpvc/?username=gubukdigital&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)](https://github.com/gubukdigital)
+<p>
+  <a href="[https://github.com/gubukdigital](https://github.com/gubukdigital)">
+    <img src="[https://img.shields.io/badge/GitHub-gubukdigital-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-gubukdigital-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub" />
+  </a>
+  <img src="[https://komarev.com/ghpvc/?username=gubukdigital&style=for-the-badge&color=7C3AED&label=VIEWS](https://komarev.com/ghpvc/?username=gubukdigital&style=for-the-badge&color=7C3AED&label=VIEWS)" alt="Profile Views" />
+  <img src="[https://img.shields.io/badge/Status-Open%20to%20Collab-10B981?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Collab-10B981?style=for-the-badge)" alt="Status" />
+</p>
 
 </div>
 
 ---
 
-<h2 align="center">👋 TENTANG SAYA</h2>
-
-Halo! Selamat datang di **GubukDigital**.
-
-Saya seorang **UI Engineer** yang tertarik pada pengembangan web, desain antarmuka, dan teknologi digital. Fokus saya adalah membangun pengalaman digital yang bukan hanya menarik secara visual, tetapi juga responsif, intuitif, mudah digunakan, dan memiliki struktur kode yang baik.
-
-> Merancang dengan kreativitas. Membangun dengan teknologi.
-
-```javascript
-const gubukDigital = {
+<table>
+  <thead>
+    <tr>
+      <th width="55%" align="left">👋 Tentang GubukDigital</th>
+      <th width="45%" align="left">🧠 Philosophy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        Saya fokus pada titik temu antara <b>desain antarmuka</b> dan <b>frontend engineering</b>. Tujuan saya sederhana: membangun web yang cepat, responsif, mudah diakses, dan nyaman dirawat dalam jangka panjang.<br /><br />
+        <em>"Merancang dengan kreativitas. Membangun dengan teknologi."</em>
+      </td>
+      <td valign="top">
+        <pre><code>const gubukDigital = {
   role: "UI Engineer",
-  focus: [
-    "User Interface Design",
-    "Frontend Development",
-    "Responsive Web Design",
-    "Modern Web Experience"
-  ],
-  technologies: ["HTML", "CSS", "JavaScript", "React"],
-  philosophy: "Design with purpose. Build with passion."
-};
-```
+  core: ["HTML", "CSS", "JS", "React"],
+  focus: "Clean &amp; Accessible UI",
+  motto: "Purpose &amp; Passion"
+};</code></pre>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-<h2 align="center">⚡ TECH STACK</h2>
-
-**Frontend development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML, CSS, JavaScript, React" />
-</p>
-
-**Tools & workflow**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,photoshop,illustrator" alt="VS Code, Git, GitHub, Figma, Photoshop, Illustrator" />
-</p>
-
-<h2 align="center">🎯 AREA OF INTEREST</h2>
-
-| Area | Fokus |
-|:--|:--|
-| UI Engineering | Antarmuka modern dan intuitif |
-| Frontend Development | Website responsif dan fungsional |
-| Responsive Design | Pengalaman konsisten di desktop dan mobile |
-| Web Interaction | Interaksi yang jelas dan menyenangkan |
-| Component Design | Komponen UI yang reusable dan terstruktur |
-
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
-
-Saat ini profil publik saya menampilkan repository profil **gubukdigital**. Bagian ini siap diisi dengan project pilihan setelah repository portofolio tersedia—saya tidak menambahkan project contoh seolah-olah sudah pernah dibuat.
-
-<!-- Setelah punya project, tambahkan kartu/link di sini. Contoh:
-- [Nama Project](https://github.com/gubukdigital/NAMA-REPO) — deskripsi singkat project.
--->
-
-<h2 align="center">📊 GITHUB STATISTICS</h2>
+<h3 align="center">⚡ Tech Stack &amp; Creative Tools</h3>
 
 <div align="center">
 
-<img width="49%" src="./profile/stats.svg" alt="GubukDigital GitHub Statistics" />
+<img src="[https://skillicons.dev/icons?i=html,css,js,react,vscode,git,github,figma,photoshop,illustrator&perline=10](https://skillicons.dev/icons?i=html,css,js,react,vscode,git,github,figma,photoshop,illustrator&perline=10)" alt="Tech Stack & Tools" />
 
-<img width="49%" src="./profile/top-langs.svg" alt="GubukDigital Top Languages" />
+<br />
+<sub><b>Frontend:</b> HTML · CSS · JavaScript · React &nbsp;|&nbsp; <b>Design &amp; Workflow:</b> Figma · Photoshop · Illustrator · Git · VS Code</sub>
 
 </div>
 
+<br />
 
-<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
+<details>
+  <summary><b>🎯 Lihat Detail Area Fokus &amp; Minat</b></summary>
+  <br />
+
+| Area | Fokus Utama |
+| :--- | :--- |
+| **UI Engineering** | Menerjemahkan desain ke antarmuka modern & presisi |
+| **Frontend Development** | Aplikasi web responsif, cepat, dan fungsional |
+| **Component Design** | Komponen UI yang *reusable* dan terstruktur |
+| **Web Interaction** | *Micro-interaction* yang halus dan intuitif |
+
+</details>
+
+---
+
+### 🚀 Featured Projects
+
+> Saat ini repositori publik difokuskan pada profil **`gubukdigital`**. Ruang ini disiapkan untuk *showcase* komponen UI, eksperimen React, dan studi kasus desain berikutnya.
+
+| Slot | Rencana Showcase | Status |
+| :--- | :--- | :--- |
+| **01** | **UI Component Playground** — Koleksi komponen React & *design token* | `Planned` |
+| **02** | **Responsive Landing Page** — Implementasi *pixel-perfect* dari Figma | `Planned` |
+| **03** | **Frontend Notes** — Catatan pola arsitektur & *best practice* | `Planned` |
+
+---
+
+### 📊 GitHub Activity &amp; Contribution
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/gubukdigital/gubukdigital/output/github-contribution-grid-snake.gif"
-    width="100%"
-    alt="GubukDigital Contribution Snake"
-  />
+
+| GitHub Stats | Top Languages |
+| :---: | :---: |
+| <img src="./profile/stats.svg" alt="GubukDigital GitHub Statistics" /> | <img src="./profile/top-langs.svg" alt="GubukDigital Top Languages" /> |
+
+<br />
+
+<img src="[https://raw.githubusercontent.com/gubukdigital/gubukdigital/output/github-contribution-grid-snake.gif](https://raw.githubusercontent.com/gubukdigital/gubukdigital/output/github-contribution-grid-snake.gif)" width="100%" alt="GubukDigital Contribution Snake" />
+
 </div>
 
-
-<h2 align="center">🌱 CURRENT FOCUS</h2>
-
-- 🌱 Mengembangkan kemampuan frontend development.
-- ⚛️ Memperdalam React dan JavaScript modern.
-- 🎨 Menciptakan antarmuka yang lebih baik dan mudah digunakan.
-- 🚀 Membangun project digital yang bermanfaat.
-
-<h2 align="center">🤝 LET'S CONNECT</h2>
-
-Terbuka untuk belajar, berbagi ide, dan berkolaborasi dalam project digital.
+---
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github)](https://github.com/gubukdigital)
+### 🤝 Mari Terhubung
 
-**THANK YOU FOR VISITING!**
+Terbuka untuk belajar, berbagi ide, *code review*, dan kolaborasi proyek digital.
 
-<sub>© 2027 GubukDigital · Crafted with creativity and code.</sub>
+<a href="[https://github.com/gubukdigital](https://github.com/gubukdigital)">
+  <img src="[https://img.shields.io/badge/Follow-@gubukdigital-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Follow-@gubukdigital-7C3AED?style=for-the-badge&logo=github&logoColor=white)" alt="Follow GitHub" />
+</a>
+
+<br /><br />
+
+<sub>© 2027 <b>GubukDigital</b> · Crafted with creativity and code.</sub>
 
 </div>
